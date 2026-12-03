@@ -1,0 +1,23 @@
+{
+  "name": "fps-multiplayer-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts"
+  },
+  "dependencies": {
+    "colyseus": "latest",
+    "@colyseus/schema": "latest",
+    "@colyseus/ws-transport": "latest"
+  },
+  "devDependencies": {
+    "tsx": "latest",
+    "typescript": "latest",
+    "@types/node": "latest"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
